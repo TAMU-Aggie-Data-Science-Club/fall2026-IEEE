@@ -17,6 +17,7 @@
 | 6 | Physical commissioning | Boards/pins/calibration/polarity/ratings/thresholds, independent cutoff and supervised tests; separated because no hardware safety settings are approved. | Hardware lead + faculty | Pending approval |
 | 7 | Transformer physics and detection correction | Implement source-verified IEEE C57.91-2011 and real Alliander IEC analysis; retain RC/Ridge rig benchmark, separate crossing/temperature metrics, independent rail profiles and model-domain gates to correct the original baseline-first architecture. | Both software teams | Software verification; physical validation pending |
 | 8 | ESP-NOW two-board integration | Replace the provisional UART path with USB + ESP-NOW, preserve monitor-only/domain gates, decouple mock sensors from radio, test bounded fragmentation and provide independent flashing/pairing handoff so both teams can bench-test without relays. | Algorithm + embedded | Migration software validation; hardware pairing pending |
+| 9 | ENTROPY poster digital twin | Standalone mobile PWA that demonstrates the simulated thermal protection loop to poster visitors using their phones and a public QR link. | Both software teams | Local verification; public hosting and iPhone smoke test pending |
 
 ## Timeline (rough)
 
@@ -28,6 +29,7 @@ Revision: source-verified oil physics + domain-separated comparisons/detection,
           independent rig profiles and software regression verification
 Wireless: bounded ESP-NOW + two independent safe firmware targets -> operator
           peer provisioning/bench verification -> approved physical commissioning
+Poster:   browser simulation -> static HTTPS hosting -> iPhone/QR rehearsal
 ```
 
 ## Working agreements
